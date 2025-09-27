@@ -15,10 +15,6 @@ An end-to-end, full-stack platform that transforms unstructured customer feedbac
 
 ---
 
-### 🔴 Live Demo
-
-**[Link to your deployed application]** *(We will add this once deployed)*
-
 ### ✨ Key Features in Action
 
 **Dynamic Dashboard & Document Ingestion**
